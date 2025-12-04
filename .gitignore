@@ -1,0 +1,17 @@
+
+.DS_Store
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+__pycache__/
+*.pyc
+*.tex
+
+# Données lourdes
+output.npy
+logs/

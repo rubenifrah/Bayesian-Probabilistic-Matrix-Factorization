@@ -1,0 +1,23 @@
+
+2025-10-13 00:21:48,Bayesian,"{k:2,n_iterations:100,burn_in:10,verbose:False,random_state:0}",0.86024,0.47942
+2025-10-13 00:25:57,Bayesian,"{k:2,n_iterations:100,burn_in:10,verbose:False,random_state:0}",0.86024,0.47942
+2025-10-13 00:28:23,Bayesian,"{k:10,n_iterations:200,burn_in:20,verbose:True,random_state:0}",0.85469,0.48176
+2025-10-13 00:34:11,Bayesian,"{k:20,n_iterations:200,burn_in:20,verbose:True,random_state:0}",0.85460,0.48144
+2025-10-13 16:32:51,Bayesian,"{k:20,n_iterations:200,burn_in:120,verbose:True,random_state:0}",0.85695,0.47870
+2025-10-13 16:36:23,Bayesian,"{k:20,n_iterations:100,burn_in:60,verbose:True,random_state:0}",0.86007,0.48071
+2025-10-13 16:44:23,Bayesian,"{k:2,n_iterations:100,burn_in:10,verbose:True,random_state:0}",0.86024,0.47942
+2025-10-13 16:49:16,Bayesian,"{k:2,n_iterations:100,burn_in:10,verbose:True,random_state:0}",0.86024,0.47942
+2025-10-13 16:52:38,Bayesian,"{k:2,n_iterations:100,burn_in:10,verbose:True,random_state:0}",0.87271,0.65704
+2025-10-13 17:05:37,Bayesian,"{k:2,n_iterations:100,burn_in:10,verbose:True,random_state:0}",0.86345,0.47942
+2025-10-13 17:08:28,Bayesian,"{k:2,n_iterations:100,burn_in:10,verbose:True,random_state:0}",0.86024,0.47942
+2025-10-13 17:11:32,Bayesian,"{k:30,n_iterations:100,burn_in:10,verbose:True,random_state:0}",0.85289,0.48338
+2025-10-13 17:36:52,Bayesian,"{k:10,n_iterations:200,burn_in:100,verbose:True,random_state:0}",0.85685,0.48241
+2025-10-14 09:55:30,Bayesian,"{k:10,n_iterations:200,burn_in:100,verbose:True,random_state:0}",0.85685,0.48241
+2025-10-14 09:56:11,Bayesian,"{k:10,n_iterations:20,burn_in:10,verbose:True,random_state:0}",0.87905,0.47305
+2025-10-14 10:11:04,Bayesian,"{k:10,n_iterations:20,burn_in:10,verbose:True,random_state:0}",0.87905,0.47305
+2025-10-14 12:10:29,Bayesian,"{k:10,n_iterations:50,burn_in:30,verbose:True,random_state:0}",0.86502,0.47611
+2025-10-14 23:10:40,ALS,"{k:10,n_iter:50,verbose:True}",1.40901,0.36403
+2025-10-14 23:10:40,GD_IU,"{k:10,n_epochs:50,lambda_:0.1,mu:0.1,lr:0.001}",3.21141,0.02042
+2025-10-14 23:12:58,Bayesian,"{k:10,n_iterations:50,burn_in:30,verbose:True,random_state:0}",0.86502,0.47611
+2025-10-14 23:12:58,ALS,"{k:10,n_iter:50,verbose:True}",1.40901,0.36403
+2025-10-14 23:12:58,GD_IU,"{k:10,n_epochs:50,lambda_:0.1,mu:0.1,lr:0.001}",3.21141,0.02042
